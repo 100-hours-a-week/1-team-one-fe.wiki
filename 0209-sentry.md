@@ -22,20 +22,25 @@
 빌드 시점에 주입되는 환경변수 구조로 통일
 
 dev
+```
 NEXT_PUBLIC_ENV=development
 NEXT_PUBLIC_RELEASE=projectName@dev-<git-sha>
 NEXT_PUBLIC_SENTRY_DSN=<dev-dsn>
+```
 
 staging
+```
 NEXT_PUBLIC_ENV=staging
 NEXT_PUBLIC_RELEASE=projectName@staging-<git-sha>
 NEXT_PUBLIC_SENTRY_DSN=<staging-dsn>
+```
 
 prod
+```
 NEXT_PUBLIC_ENV=production
 NEXT_PUBLIC_RELEASE=projectName@prod-<git-sha>
 NEXT_PUBLIC_SENTRY_DSN=<prod-dsn>
-
+```
 
 이렇게 Sentry release 값은 Git 커밋 SHA 기반으로 통일했다. 
 => 이렇게 한 이유는 
