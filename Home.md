@@ -44,7 +44,7 @@ fe wiki 입니다.
 [[260209 FCM 푸시알람 트러블 슈팅 | 260209 FCM 푸시알람 트러블 슈팅]]   
 [[260210 sentry | 0209 sentry]]   
 [[260223 optimistic update 처리 | 260223 optimistic update 처리]]   
-[[page router 에서의 공통 레이아웃 처리 방식 정리 | page router 에서의 공통 레이아웃 처리 방식 정리]]   
+[[에러 | component type 에러]]   
 
 
 
