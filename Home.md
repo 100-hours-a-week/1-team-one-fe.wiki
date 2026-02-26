@@ -22,6 +22,8 @@ fe wiki 입니다.
 [[디자인 시스템 정책 정리 | FE-디자인 시스템 정책]]   
 [[tanstack query key 관리 정책에 대한 인사이트 | FE-querykey 전략]]   
 [[typescript interface 사용 전략 | FE-인터페이스 전략 - typescript]]   
+[[네이밍 컨벤션 | 네이밍 컨벤션]]
+
 
 ## 장애사항 대응
 [[bff 단일 프록시 구성으로 인한 장애사항 대응 | FE-장애사항 대응 - bff]]
